@@ -1,0 +1,52 @@
+{
+  "model": "KNN",
+  "sklearn_version": "1.6.1",
+  "target": "diagnosed_diabetes",
+  "features": [
+    "age",
+    "alcohol_consumption_per_week",
+    "physical_activity_minutes_per_week",
+    "diet_score",
+    "sleep_hours_per_day",
+    "screen_time_hours_per_day",
+    "family_history_diabetes",
+    "hypertension_history",
+    "cardiovascular_history",
+    "bmi",
+    "waist_to_hip_ratio",
+    "systolic_bp",
+    "diastolic_bp",
+    "heart_rate",
+    "pulse_pressure",
+    "activity_to_screen_ratio",
+    "glucose_fasting",
+    "glucose_postprandial",
+    "hba1c",
+    "smoking_status"
+  ],
+  "numeric_features": [
+    "age",
+    "alcohol_consumption_per_week",
+    "physical_activity_minutes_per_week",
+    "diet_score",
+    "sleep_hours_per_day",
+    "screen_time_hours_per_day",
+    "family_history_diabetes",
+    "hypertension_history",
+    "cardiovascular_history",
+    "bmi",
+    "waist_to_hip_ratio",
+    "systolic_bp",
+    "diastolic_bp",
+    "heart_rate",
+    "pulse_pressure",
+    "activity_to_screen_ratio",
+    "glucose_fasting",
+    "glucose_postprandial",
+    "hba1c"
+  ],
+  "categorical_features": [
+    "smoking_status"
+  ],
+  "interpretation": "Classifies recorded diabetes status using the supplied dataset features. This is not a validated prospective screening or diagnostic tool."
+}
